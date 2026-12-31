@@ -177,7 +177,7 @@ An autonomous, IoT-integrated retail navigation framework with edge-based real-t
 <th width="33%" align="center"><h3><img src="https://cdn.simpleicons.org/credly/F15A22" width="24" valign="middle" /> Credly</h3></th>
 </tr>
 <tr align="center" valign="middle">
-<td><br/><img src="https://assets.leetcode.com/static_assets/others/100_1080_1080.png" alt="LeetCode 100 Days" width="80" />&nbsp;&nbsp;<img src="https://assets.leetcode.com/static_assets/others/50_1080_1080.png" alt="LeetCode 50 Days" width="80" /><br/>&nbsp;</td>
+<td><br/><img src="https://assets.leetcode.com/static_assets/others/200_1080_1080.png" alt="LeetCode 200 Days" width="70" />&nbsp;&nbsp;<img src="https://assets.leetcode.com/static_assets/others/100_1080_1080.png" alt="LeetCode 100 Days" width="70" />&nbsp;&nbsp;<img src="https://assets.leetcode.com/static_assets/others/50_1080_1080.png" alt="LeetCode 50 Days" width="70" /><br/>&nbsp;</td>
 <td><br/><img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 Design Pioneer" width="115" /><br/>&nbsp;</td>
 <td><br/><img src="https://images.credly.com/size/680x680/images/650ebdbe-d526-4b47-b186-c1ab516b5a7c/image.png" alt="Credly MongoDB Badge" width="115" /><br/>&nbsp;</td>
 </tr>
