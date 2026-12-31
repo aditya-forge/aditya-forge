@@ -179,7 +179,7 @@ An autonomous, IoT-integrated retail navigation framework with edge-based real-t
 <tr align="center" valign="middle">
 <td><br/><img src="https://assets.leetcode.com/static_assets/others/200_1080_1080.png" alt="LeetCode 200 Days" width="70" />&nbsp;&nbsp;<img src="https://assets.leetcode.com/static_assets/others/100_1080_1080.png" alt="LeetCode 100 Days" width="70" />&nbsp;&nbsp;<img src="https://assets.leetcode.com/static_assets/others/50_1080_1080.png" alt="LeetCode 50 Days" width="70" /><br/>&nbsp;</td>
 <td><br/><img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 Design Pioneer" width="115" /><br/>&nbsp;</td>
-<td><br/><img src="https://images.credly.com/size/680x680/images/650ebdbe-d526-4b47-b186-c1ab516b5a7c/image.png" alt="Credly MongoDB Badge" width="115" /><br/>&nbsp;</td>
+<td><br/><img src="https://images.credly.com/size/680x680/images/650ebdbe-d526-4b47-b186-c1ab516b5a7c/image.png" alt="Credly MongoDB Badge" width="115" />&nbsp;&nbsp;<img src="./assets/google-cloud-applying-ai-principles.png" alt="Google Cloud - Responsible AI: Applying AI Principles with Google Cloud" width="115" /><br/>&nbsp;</td>
 </tr>
 </table>
 </div>
